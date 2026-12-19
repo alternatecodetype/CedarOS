@@ -1,8 +1,8 @@
 <div align="center">
 <img width="600" alt="cedarostext" src="https://github.com/user-attachments/assets/da935154-1569-4586-855f-b48ced5459bc" />
 
-  ![Latest Tag](https://img.shields.io/github/v/tag/alternatecodetype/CedarOS?label=latest&labelColor=grey&color=blue) ![Development Active](https://img.shields.io/badge/development-active-brightgreen?labelColor=grey) ![GitHub Stars](https://img.shields.io/github/stars/alternatecodetype/CedarOS?style=flat&label=stars&labelColor=grey&color=red)
-
+  ![Latest Tag](https://img.shields.io/github/v/tag/alternatecodetype/CedarOS?label=latest&labelColor=grey&color=blue) ![Development Active](https://img.shields.io/badge/development-active-brightgreen?labelColor=grey)
+  
 </div>
 
 # What is CedarOS?
