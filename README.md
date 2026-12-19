@@ -49,7 +49,7 @@ Do not interfere with or close the prompt; it will automatically close once it h
 
 ***
 
-From there, use a USB flashing tool like Rufus or balenaEtcher to flash the ISO file to a USB drive. On some early builds such as v0.4, the USB will be created and finish with a "File already existed" error. You can ignore that, as it does not break the USB image. This bug should be fixed in later updates.
+From there, use some USB flashing tool (like Rufus or balenaEtcher) to flash the ISO file to a USB drive. On some early builds such as v0.4, the USB will be created and finish with a "File already existed" error. You can ignore that, as it does not break the USB image. This bug should be fixed in later updates.
 
 
 
