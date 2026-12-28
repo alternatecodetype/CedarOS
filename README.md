@@ -37,7 +37,7 @@ Now here's where you need to run a script. If you run Windows, run the Windows B
 
 ***
 
-Do not interfere with or close the prompt; it will automatically close once it has finished. After the window closes, look in the folder you ran the script from, and you should see a newly created ISO file. The name of the file may vary.
+If you are building v0.4.1, you press any key once the script has finished. v0.4's script will automatically close once it has finished. After the window closes, look in the folder you ran the script from, and you should see a newly created ISO file. The name of the file may vary.
 
 ***
 
