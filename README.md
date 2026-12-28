@@ -8,7 +8,7 @@
 # What is CedarOS?
 CedarOS is a linux distribution based on Debian and uses the Budgie Desktop environment. The goal is to provide a simple yet powerful operating system that anyone can pick up and learn.
 # How do I install it?
-Installation is not very complicated. First, go to the releases page, and download the latest release. In this example, we will be using a Windows PC, and creating the v0.4 ISO. Download all of the files in the assets area, except the last two.
+Installation is not very complicated. First, go to the releases page, and download the latest release. In this example, we will be using a Windows PC. Download all of the files in the assets area, except the last two.
 ***
 <div align="center">
   
@@ -33,7 +33,7 @@ Now here's where you need to run a script. If you run Windows, run the Windows B
 
 ***
 
-<img width="1162" height="686" alt="Screenshot 2026-12-13 at 7 40 36 PM" src="https://github.com/user-attachments/assets/cd52dcd0-7675-4dd3-9873-e5b29d8c0990" />
+<img width="1141" height="705" alt="image" src="https://github.com/user-attachments/assets/d6d36c33-7f29-484a-b3d2-981316f41312" />
 
 ***
 
