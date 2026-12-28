@@ -12,7 +12,7 @@ Installation is not very complicated. First, go to the releases page, and downlo
 ***
 <div align="center">
   
-<img width="1225" height="437" alt="Screenshot 2026-12-13 at 7 26 14 PM" src="https://github.com/user-attachments/assets/f0058518-05e6-4583-80de-3c32e1a83457" />
+<img width="1193" height="445" alt="Screenshot 2026-12-28 at 6 39 59 PM" src="https://github.com/user-attachments/assets/801702f2-5f2a-4011-a5f9-fde78a2252e5" />
 
 </div>
 
